@@ -1,0 +1,8 @@
+.env
+.backup/
+node_modules/
+npm-debug.log*
+*.log
+database/*.sqlite
+database/*.sqlite-shm
+database/*.sqlite-wal
